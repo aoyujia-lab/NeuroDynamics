@@ -1,0 +1,14 @@
+# Analysis outputs live on the data drive.
+/bkup/
+/output/
+/papers/steady_unsteady_archive_*/
+/papers/steady_unsteady/analysis/
+/papers/steady_unsteady/results/
+/papers/steady_unsteady/Comment.docx
+/papers/steady_unsteady/manuscript_v2.docx
+/MathWorks/
+__pycache__/
+*.asv
+*.log
+matlab.mat
+simulation_results_no_jitter/

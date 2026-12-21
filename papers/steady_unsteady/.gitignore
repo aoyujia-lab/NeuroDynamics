@@ -1,0 +1,21 @@
+# Study inputs and generated artifacts
+/data/
+/figure7/network/results/
+/Figure_Panels/
+/Figure_Results/
+/Results/
+/SVM_permutation_results/
+*.mat
+!figure1/inputs/figure1_draws.mat
+!figure7/inputs/figure7_draws.mat
+!figure7/network/averageConnectivity_Fpt.mat
+*.nii
+*.nii.gz
+*.zip
+*.log
+
+# Local editor files
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
